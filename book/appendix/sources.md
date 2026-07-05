@@ -41,6 +41,11 @@
 **デューク・エリントン (Duke Ellington)**
 - 『It Don't Mean a Thing (If It Ain't Got That Swing)』(1931) ― 曲名への言及
 
+## 参考動画
+
+- **松村敬史 日本バックビート振興会 会長** ― YouTubeチャンネル [@backbeatCEO](https://www.youtube.com/@backbeatCEO)
+  リズムの「間」、2・4のノリ、身体感覚からのリズム習得について、日本語で数多くの実演・議論を公開しているチャンネル。本書の執筆にあたり、重要な参考とした。
+
 ## 方法論の背景
 
 - **リトミック（体でリズムを感じてから楽器へ）** ― エミール・ジャック=ダルクローズ (Émile Jaques-Dalcroze) が20世紀初頭に確立した音楽教育法
